@@ -1,0 +1,8 @@
+patientId;date;title;value
+1001;2026-01-10;Consulta;Paciente relata melhora do quadro geral.
+1001;2026-01-10;Consulta;"{""label"": ""Queixa Principal"", ""config"": {}, ""type"": ""text"", ""value"": ""Dor de cabe\u00e7a frequente h\u00e1 2 semanas""}"
+1002;2026-01-12;Retorno;"{""value"": ""CID-10"", ""codes"": [""G43.0"", ""G43.1""]}"
+1003;2026-01-25;Avaliação;"{""exams"": [{""code"": ""HMG"", ""description"": ""Hemograma Completo""}, {""code"": ""GLI"", ""description"": ""Glicemia em Jejum""}], ""description"": ""Exames de rotina""}"
+1003;2026-01-25;Avaliação;Paciente estável, sem intercorrências.
+1004;2026-02-01;Retorno;"{""label"": ""Queixa Principal"", ""config"": {}, ""type"": ""text"", ""value"": ""Dor de cabe\u00e7a frequente h\u00e1 2 semanas""}"
+1005;2026-01-28;Consulta;Queixa de dor lombar há 3 dias.

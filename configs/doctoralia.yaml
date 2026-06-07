@@ -1,0 +1,63 @@
+client_id: "doctoralia"
+client_name: "Doctoralia"
+
+source_encoding: "utf-8"
+sep: ";"
+date_format: "%Y-%m-%d"
+datetime_format: "%Y-%m-%d %H:%M"
+
+expected_files:
+  - patients.csv
+  - patients_appointments.csv
+  - patients_ehr.csv
+
+mappings:
+  marital_status:
+    undefined:   null
+    married:     "ma"
+    notmarried:  null
+    widower:     "wi"
+    divorced:    "di"
+    stableunion: "st"
+    separate:    "se"
+
+  education:
+    undefined:                  null
+    none:                       null
+    universityeducation:        "h"
+    highschool:                 "s"
+    elementaryschool:           "f"
+    incompletehighereducation:  "fn"
+    incompleteelementaryschool: "sn"
+    postgraduate:               "p"
+
+  nationality:
+    brasileira: "br"
+    brasileiro: "br"
+    brasil:     "br"
+    portugal:   "pt"
+
+  country:
+    brazil:     "br"
+    brasil:     "br"
+    portugal:   "pt"
+    inglaterra: "gb"
+    italia:     "it"
+
+  gender:
+    male:   "m"
+    female: "f"
+    other:  null
+
+  active:
+    active:    "1"
+    undefined: "1"
+    notactive: "0"
+
+  scheduling_status:
+    confirmedbypatient:     "po"
+    scheduled:              "sc"
+    canceledbyuser:         "ca"
+    canceledbypatient:      "pa"
+    waitingforconfirmation: "sc"
+    confirmedbyadmin:       "co"

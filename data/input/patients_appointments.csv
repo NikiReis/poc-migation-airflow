@@ -1,0 +1,8 @@
+patientId;first name;last name;start time;end time;agenda;appointment status;service;comments;schedule id;eventId;lastmodified;created;recurrency type
+1001;Ana;Silva;2026-01-10 09:00;2026-01-10 09:30;Dr. Paulo;confirmedbypatient;Consulta Clínica;;5001;9001;2026-01-09;2026-01-08;
+1002;Bruno;Costa;2026-01-12 14:30;2026-01-12 15:00;Dr. Paulo;scheduled;Retorno;Paciente novo;5002;9002;2026-01-09;2026-01-08;
+1001;Ana;Silva;2026-01-20 10:00;2026-01-20 10:30;Dr. Paulo;canceledbypatient;Consulta Clínica;;5003;9003;2026-01-09;2026-01-08;
+1003;Carlos;Lima;2026-01-25 08:00;2026-01-25 08:30;Dr. Paulo;confirmedbyadmin;Avaliação;;5004;9004;2026-01-09;2026-01-08;
+1005;Eduardo;Neves;2026-01-28 16:00;2026-01-28 16:30;Dr. Paulo;waitingforconfirmation;Consulta Clínica;Urgência;5005;9005;2026-01-09;2026-01-08;
+1004;Diana;Souza;2026-02-01 11:00;2026-02-01 11:30;Dr. Paulo;confirmedbypatient;Retorno;;5006;9006;2026-01-09;2026-01-08;
+1002;Bruno;Costa;2026-02-05 09:30;2026-02-05 10:00;Dr. Paulo;scheduled;Avaliação;;5007;9007;2026-01-09;2026-01-08;
